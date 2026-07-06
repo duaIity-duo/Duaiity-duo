@@ -1,4 +1,5 @@
-## Hi there 👋
+<img width="1508" height="2030" alt="20260706_010253" src="https://github.com/user-attachments/assets/ae1fefe9-3747-4c73-93bf-6c336a5e0763" />
+
 
 <!--
 **duaIity-duo/Duaiity-duo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
